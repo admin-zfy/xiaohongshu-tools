@@ -1,0 +1,28 @@
+{
+  "industry": "服装",
+  "icon": "👗",
+  "keywords": [
+    { "key": "itemName", "label": "单品名称", "placeholder": "如：法式碎花连衣裙" },
+    { "key": "style", "label": "风格标签", "placeholder": "如：温柔风/酷辣风/通勤风" },
+    { "key": "price", "label": "价格", "placeholder": "如：89元" },
+    { "key": "bodyType", "label": "适合身材", "placeholder": "如：梨形身材/小个子" },
+    { "key": "occasion", "label": "穿搭场景", "placeholder": "如：约会/上班/度假" }
+  ],
+  "templates": [
+    "救命🆘 这条{itemName}也太显瘦了吧！{bodyType}的姐妹闭眼入",
+    "被同事追问链接的{itemName}🔥 {occasion}穿它直接封神",
+    "就{itemName}这么搭！{style}拿捏住了✨ 才{price}",
+    "{bodyType}千万别买{itemName}！！！除非你看过这个👆",
+    "衣橱必备💡 {itemName}的3种{occasion}穿法 第2套绝了",
+    "姐妹们都在问的{itemName}🔗 {price}穿出大牌质感",
+    "这可能是全网最全的{itemName}测评📊 {bodyType}必看",
+    "{style}yyds！{itemName}一上身同事以为我瘦了10斤",
+    "秋冬天{occasion}怎么穿🍂 {itemName}配大衣太高级了",
+    "几十块钱的{itemName}穿出千元感💎 {style}搭配秘籍",
+    "千万别搜{itemName}🛍️ 我怕你的钱包撑不住",
+    "被我妈夸爆的{itemName}😭 就{price}也太值了吧！",
+    "{occasion}ootd｜{itemName}让{bodyType}也能轻松驾驭{style}",
+    "自从入了这件{itemName}，我把衣柜里类似的都扔了🗑️",
+    "熬夜整理！{bodyType}选择{itemName}的避坑指南⚠️"
+  ]
+}

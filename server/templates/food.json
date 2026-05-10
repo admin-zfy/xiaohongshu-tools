@@ -1,0 +1,28 @@
+{
+  "industry": "餐饮",
+  "icon": "🍔",
+  "keywords": [
+    { "key": "dishName", "label": "菜品名称", "placeholder": "如：番茄牛腩面" },
+    { "key": "shopName", "label": "店铺名称", "placeholder": "如：老王面馆" },
+    { "key": "location", "label": "位置/商圈", "placeholder": "如：太古里负一楼" },
+    { "key": "price", "label": "人均价格", "placeholder": "如：28元" },
+    { "key": "feature", "label": "特色亮点", "placeholder": "如：汤底熬6小时" }
+  ],
+  "templates": [
+    "救命🆘 {location}这家{dishName}好吃到我想报警！！",
+    "藏在{location}的宝藏小店🏠 {dishName}一口入魂",
+    "人均{price}！{location}这家{shopName}的{dishName}绝了",
+    "{dishName}这样做才好吃💯 老板说{feature}",
+    "被问了100遍的{dishName}配方📝 今天公开！",
+    "吃完这家{shopName}我哭了😭 {dishName}也太地道了吧",
+    "{location}必吃榜🏆 {dishName}配上{feature}绝绝子",
+    "周末排队2小时就为这一口{dishName}🔥 值不值？",
+    "闺蜜非拉我来的{shopName}，{dishName}直接封神👑",
+    "外地人不知道的{location}小吃🧭 {dishName}{price}管饱",
+    "谁懂啊家人们😍 {dishName}加{feature}这种搭配太绝了",
+    "{price}吃出{price}00块的感觉✨ {shopName}的{dishName}打破认知",
+    "老板说{dishName}的灵魂是{feature}🤫 一般人我不告诉",
+    "这{dishName}我连吃了7天都不腻🍜 就在{location}",
+    "姐妹们快冲🏃‍♀️ {shopName}出新品的{dishName}也太可以了"
+  ]
+}

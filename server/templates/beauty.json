@@ -1,0 +1,28 @@
+{
+  "industry": "美妆",
+  "icon": "💄",
+  "keywords": [
+    { "key": "productName", "label": "产品名称", "placeholder": "如：哑光唇釉#305" },
+    { "key": "brand", "label": "品牌", "placeholder": "如：花西子/完美日记" },
+    { "key": "effect", "label": "功效/效果", "placeholder": "如：遮瑕/持妆12h/秒变冷白皮" },
+    { "key": "skinType", "label": "适合肤质", "placeholder": "如：油皮/干皮/敏感肌" },
+    { "key": "price", "label": "价格", "placeholder": "如：59元" }
+  ],
+  "templates": [
+    "{skinType}姐妹看过来👀 {brand}的{productName}也太好用了吧",
+    "这{productName}持妆12小时不脱🤯 {skinType}亲测有效",
+    "花{price}买到{effect}的神仙{productName}🌟 我不允许你不知道",
+    "被问最多的口红色号💋 就是这支{productName}！谁涂谁白",
+    "{skinType}必入的{productName}📦 {effect}效果堪比大牌",
+    "用了一次{productName}我就把大牌闲置了😱 才{price}",
+    "素颜出门被夸皮肤好✨ 全靠{productName}的{effect}效果",
+    "{brand}新品{productName}测评📝 {skinType}使用7天前后对比",
+    "几十块的{productName}用出千元效果💎 {effect}真的绝",
+    "别再乱买了🙅‍♀️ {skinType}选择{productName}的避坑指南",
+    "这{productName}也太适合{skinType}了吧！{effect}太惊喜了",
+    "全网最真实的{productName}测评🔥 {price}到底值不值？",
+    "零基础化妆必备的{productName}🎨 {skinType}新手友好",
+    "被导购忽悠买了{productName}，没想到{effect}这么好用",
+    "这个{productName}已经安利给10个姐妹了👯‍♀️ {skinType}冲"
+  ]
+}
