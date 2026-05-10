@@ -70,6 +70,7 @@ export default function TitleGenerator() {
       const data = await res.json();
       if (data.success) {
         setTitles(data.titles);
+        window.dispatchEvent(new Event('tool:used'));
         if (!isPremium) {
           const newCount = dailyCount + 1;
           setDailyCount(newCount);
@@ -229,16 +230,7 @@ export default function TitleGenerator() {
         </section>
       )}
 
-      {/* Empty state */}
-      {!selectedIndustry && titles.length === 0 && (
-        <div className="text-center py-16">
-          <div className="text-6xl mb-4">🔥</div>
-          <h2 className="text-lg font-bold text-white mb-2">小红书爆款标题生成器</h2>
-          <p className="text-sm text-gray-500 max-w-md mx-auto">
-            选择行业 → 填入关键词 → 一键生成 15 条高互动的爆款标题模板
-          </p>
-        </div>
-      )}
+      {/* Empty state — hero handled in App.jsx */}
     </div>
   );
 }
